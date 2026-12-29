@@ -1,0 +1,71 @@
+import { Router } from 'express';
+import authRoutes from './authRoutes.js';
+import productRoutes from './productRoutes.js';
+import batchRoutes from './batchRoutes.js';
+import transactionRoutes from './transactionRoutes.js';
+import refundRoutes from './refundRoutes.js';
+import supplierRoutes from './supplierRoutes.js';
+import purchaseOrderRoutes from './purchaseOrderRoutes.js';
+import auditRoutes from './auditRoutes.js';
+import deviceRoutes from './deviceRoutes.js';
+import gstRoutes from './gstRoutes.js';
+import shiftRoutes from './shiftRoutes.js';
+import paymentRoutes from './paymentRoutes.js';
+import forecastRoutes from './forecastRoutes.js';
+import branchRoutes from './branchRoutes.js';
+import notificationRoutes from './notificationRoutes.js';
+import blockchainRoutes from './blockchainRoutes.js';
+import aiRoutes from './aiRoutes.js';
+import loyaltyRoutes from './loyaltyRoutes.js';
+import basketRoutes from './basketRoutes.js';
+import anomalyRoutes from './anomalyRoutes.js';
+import communicationRoutes from './communicationRoutes.js';
+import eInvoiceRoutes from './eInvoiceRoutes.js';
+import scheduleRoutes from './scheduleRoutes.js';
+import liveRoutes from './liveRoutes.js';
+import transferRoutes from './transferRoutes.js';
+import insightsRoutes from './insightsRoutes.js';
+import mlRoutes from './mlRoutes.js';
+import khataRoutes from './khataRoutes.js';
+import { authenticate, requireRole } from '../middleware/auth.js';
+import { overrideDiscount } from '../controllers/transactionController.js';
+import { adjustStock } from '../controllers/productController.js';
+
+const router = Router();
+
+router.use('/auth', authRoutes);
+router.use('/products', productRoutes);
+router.use('/batches', batchRoutes);
+router.use('/transactions', transactionRoutes);
+router.use('/refunds', refundRoutes);
+router.use('/suppliers', supplierRoutes);
+router.use('/purchase-orders', purchaseOrderRoutes);
+router.use('/audit-logs', auditRoutes);
+router.use('/devices', deviceRoutes);
+router.use('/gst', gstRoutes);
+router.use('/shifts', shiftRoutes);
+router.use('/payment', paymentRoutes);
+router.use('/forecast', forecastRoutes);
+router.use('/notifications', notificationRoutes);
+router.use('/blockchain', blockchainRoutes);
+router.use('/ai', aiRoutes);
+router.use('/loyalty', loyaltyRoutes);
+router.use('/basket', basketRoutes);
+router.use('/anomalies', anomalyRoutes);
+router.use('/communications', communicationRoutes);
+router.use('/einvoice', eInvoiceRoutes);
+router.use('/schedule', scheduleRoutes);
+router.use('/live', liveRoutes);
+router.use('/transfers', transferRoutes);
+router.use('/insights', insightsRoutes);
+router.use('/ml', mlRoutes);
+router.use('/khata', khataRoutes);
+
+// Direct top-level RBAC routes as per specification
+router.post('/discounts/override', authenticate, requireRole(['manager', 'owner']), overrideDiscount);
+router.patch('/inventory/adjust', authenticate, requireRole(['manager', 'owner']), adjustStock);
+
+router.use('/', branchRoutes);
+router.use('/chain', branchRoutes);
+
+export default router;

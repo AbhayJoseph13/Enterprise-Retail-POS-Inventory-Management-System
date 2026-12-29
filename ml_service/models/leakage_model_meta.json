@@ -1,0 +1,16 @@
+{
+  "model_type": "IsolationForest",
+  "n_estimators": 150,
+  "features": [
+    "void_rate",
+    "avg_discount",
+    "max_discount_pct",
+    "no_sale_drawer_kicks",
+    "post_payment_edits",
+    "after_hours_rate",
+    "cash_share"
+  ],
+  "total_records_trained": 3654,
+  "anomalies_detected": 147,
+  "trained_at": "2026-11-02T12:59:18.049658Z"
+}

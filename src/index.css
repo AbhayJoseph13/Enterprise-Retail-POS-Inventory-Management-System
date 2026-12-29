@@ -1,0 +1,843 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=block');
+
+:root {
+  /* Self-hosted & Google Fallback Fonts */
+  --display: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Typography Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  /* Pure White Base Color Palette with High-Contrast Neobrutalist Visibility */
+  --paper: #ffffff;            /* Pure solid white canvas requested by user */
+  --paper-elevated: #ffffff;   /* Solid white elevated card surface */
+  --paper-container: #f4f4f6;  /* High-visibility crisp container background */
+  --paper-container-high: #e5e7eb;
+  
+  --ink: #09090b;              /* Pure crisp charcoal black text for 100% visibility */
+  --ink-secondary: #27272a;    /* High-contrast readable body text */
+  --ink-muted: #52525b;        /* Clear secondary captions and metadata */
+  --ink-border: #09090b;       /* Sharp solid 1.5px border stroke for unmistakable visibility */
+  --hairline: rgba(9, 9, 11, 0.12);
+
+  /* Semantic Color Tokens */
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #0284c7;
+  --color-blockchain: #8b5cf6;
+
+  /* Saturated Semantic Accents with High Contrast */
+  --emerald: #10b981;
+  --emerald-dark: #059669;
+  --emerald-light: #d1fae5;
+  --yellow: #fde047;
+  --yellow-dark: #ca8a04;
+  --yellow-light: #fef9c3;
+  --red: #ef4444;
+  --red-dark: #b91c1c;
+  --red-light: #fee2e2;
+  --blue: #38bdf8;
+  --blue-dark: #0284c7;
+  --blue-light: #e0f2fe;
+  --purple: #a855f7;
+  --purple-dark: #7e22ce;
+  --purple-light: #f3e8ff;
+  --amber: #f59e0b;
+  --amber-dark: #b45309;
+  --amber-light: #fef3c7;
+
+  /* Material Design 3 Radii (Expressive Soft Contours) */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;           /* Standard M3 card curve */
+  --radius-lg: 22px;           /* Large containers & bento cells */
+  --radius-xl: 28px;           /* Modals & bottom sheets */
+  --radius-full: 9999px;       /* M3 pill chips & FAB buttons */
+
+  /* Neobrutalist Hard Offset Shadows (Tactile Physical Elevation) */
+  --shadow-neo-xs: 1.5px 1.5px 0px var(--ink);
+  --shadow-neo-sm: 2.5px 2.5px 0px var(--ink);
+  --shadow-neo-md: 4px 4px 0px var(--ink);
+  --shadow-neo-lg: 6px 6px 0px var(--ink);
+  --shadow-neo-xl: 8px 8px 0px var(--ink);
+  --shadow-neo-hover: 5px 5px 0px var(--ink);
+  --shadow-neo-active: 1px 1px 0px var(--ink);
+  
+  /* Floating White Header Theme */
+  --nav-bg: #ffffff;
+  --nav-bar: #ffffff;
+  --nav-fg: var(--ink);
+  --nav-muted: #27272a;
+  --nav-line: var(--ink);
+  --nav-rule: rgba(9, 9, 11, 0.2);
+  --nav-search: var(--paper-container);
+  --nav-cta: var(--ink);
+  --nav-cta-fg: #ffffff;
+}
+
+/* Dark Mode Theme Palette */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #09090b;
+  --paper-elevated: #18181b;
+  --paper-container: #27272a;
+  --paper-container-high: #3f3f46;
+  
+  --ink: #f4f4f5;
+  --ink-secondary: #e4e4e7;
+  --ink-muted: #a1a1aa;
+  --ink-border: #3f3f46;
+  --hairline: rgba(244, 244, 245, 0.14);
+
+  /* Toned semantic badge surfaces & inks for dark mode contrast */
+  --emerald-light: rgba(16, 185, 129, 0.18);
+  --emerald-dark: #6ee7b7;
+  --yellow-light: rgba(250, 204, 21, 0.18);
+  --yellow-dark: #fde047;
+  --red-light: rgba(239, 68, 68, 0.18);
+  --red-dark: #fca5a5;
+  --blue-light: rgba(56, 189, 248, 0.18);
+  --blue-dark: #7dd3fc;
+  --purple-light: rgba(168, 85, 247, 0.18);
+  --purple-dark: #d8b4fe;
+  --amber-light: rgba(245, 158, 11, 0.18);
+  --amber-dark: #fcd34d;
+
+  --shadow-neo-xs: 1.5px 1.5px 0px #3f3f46;
+  --shadow-neo-sm: 2.5px 2.5px 0px #3f3f46;
+  --shadow-neo-md: 4px 4px 0px #3f3f46;
+  --shadow-neo-lg: 6px 6px 0px #3f3f46;
+  --shadow-neo-xl: 8px 8px 0px #3f3f46;
+  --shadow-neo-hover: 5px 5px 0px #52525b;
+  --shadow-neo-active: 1px 1px 0px #52525b;
+
+  --nav-bg: #18181b;
+  --nav-bar: #18181b;
+  --nav-fg: #f4f4f5;
+  --nav-muted: #a1a1aa;
+  --nav-line: #3f3f46;
+  --nav-rule: rgba(244, 244, 245, 0.15);
+  --nav-search: #27272a;
+  --nav-cta: #f4f4f5;
+  --nav-cta-fg: #09090b;
+}
+
+/* Base Reset & Smooth Typography */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--sans);
+  background-color: var(--paper);
+  color: var(--ink);
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* Tabular Numerals for Financial & POS Data */
+.font-mono, .tabular-nums {
+  font-family: var(--font-mono);
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+/* Tactile Neo-Material Bento Grid & Cards */
+.glass-panel, .editorial-card, .neo-card {
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-neo-sm);
+  transition: border-color 0.15s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.15s cubic-bezier(0.2, 0, 0, 1);
+  position: relative;
+}
+
+.neo-card-flat {
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: none;
+}
+
+/* Tactile Buttons (Neobrutalist Press + M3 Ergonomics) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--ink);
+  cursor: pointer;
+  transition: transform 0.1s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.1s cubic-bezier(0.2, 0, 0, 1), background-color 0.15s ease;
+  text-decoration: none;
+  user-select: none;
+  box-shadow: var(--shadow-neo-sm);
+  white-space: nowrap;
+}
+
+.btn:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: var(--shadow-neo-hover);
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-neo-active);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: var(--shadow-neo-sm) !important;
+}
+
+/* Primary Ink Button */
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-neo-sm);
+}
+
+.btn-primary:hover {
+  background: var(--ink-secondary);
+  color: var(--paper);
+  box-shadow: var(--shadow-neo-hover);
+}
+
+/* Secondary White Pill Button */
+.btn-secondary {
+  background: var(--paper-elevated);
+  color: var(--ink);
+  border-color: var(--ink);
+  box-shadow: var(--shadow-neo-sm);
+}
+
+.btn-secondary:hover {
+  background: var(--paper-container);
+  color: var(--ink);
+  box-shadow: var(--shadow-neo-hover);
+}
+
+/* Emerald Checkout & Success Button */
+.btn-emerald {
+  background: var(--emerald);
+  color: #ffffff;
+  border-color: var(--ink);
+  box-shadow: var(--shadow-neo-sm);
+}
+
+.btn-emerald:hover {
+  background: var(--emerald-dark);
+  color: #ffffff;
+  box-shadow: var(--shadow-neo-hover);
+}
+
+/* Danger / Void Button */
+.btn-danger {
+  background: var(--red);
+  color: #ffffff;
+  border-color: var(--ink);
+  box-shadow: var(--shadow-neo-sm);
+}
+
+.btn-danger:hover {
+  background: var(--red-dark);
+  color: #ffffff;
+  box-shadow: var(--shadow-neo-hover);
+}
+
+/* Button Sizes */
+.btn-sm {
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-neo-xs);
+}
+
+.btn-sm:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--shadow-neo-sm);
+}
+
+.btn-sm:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 0px 0px 0px var(--ink);
+}
+
+.btn-lg {
+  padding: 14px 26px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-neo-md);
+  letter-spacing: 0.01em;
+}
+
+.btn-lg:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-neo-lg);
+}
+
+.btn-lg:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--shadow-neo-active);
+}
+
+/* Pill variant for M3 Chip Style */
+.btn-pill {
+  border-radius: var(--radius-full);
+}
+
+/* Shadcn-inspired Crisp Tactile Badges (unified across all views) */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-xs);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid var(--hairline);
+  line-height: 1.4;
+}
+
+.badge-cyan {
+  background: var(--blue-light);
+  color: var(--blue-dark);
+}
+
+.badge-emerald {
+  background: var(--emerald-light);
+  color: var(--emerald-dark);
+}
+
+.badge-amber {
+  background: var(--yellow-light);
+  color: var(--yellow-dark);
+}
+
+.badge-rose {
+  background: var(--red-light);
+  color: var(--red-dark);
+}
+
+.badge-purple {
+  background: var(--purple-light);
+  color: var(--purple-dark);
+}
+
+.badge-secondary {
+  background: var(--paper-container);
+  color: var(--ink);
+}
+
+/* Form Inputs with Tactile Stroke */
+.input-field {
+  width: 100%;
+  padding: 10px 14px;
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  outline: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  box-shadow: 2px 2px 0px rgba(17, 17, 16, 0.15);
+}
+
+.input-field:focus {
+  border-color: var(--ink);
+  box-shadow: var(--shadow-neo-sm);
+  transform: translate(-1px, -1px);
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--ink-muted);
+  opacity: 1;
+  font-weight: 400;
+}
+
+.select-field {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111110' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 15px;
+  padding-right: 38px;
+}
+
+[data-theme="dark"] .select-field {
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4f4f5' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+}
+
+/* Modals (Neobrutalist Depth + M3 Curved Sheet) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 17, 16, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.modal-content {
+  background: var(--paper-elevated);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-neo-xl);
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  color: var(--ink);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(18px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Thermal Receipt Slip */
+.thermal-receipt {
+  font-family: var(--font-mono);
+  background: #ffffff;
+  color: #111110;
+  padding: 24px;
+  border-radius: var(--radius-md);
+  max-width: 380px;
+  margin: 0 auto;
+  box-shadow: var(--shadow-neo-md);
+  font-size: 0.825rem;
+  line-height: 1.4;
+  border: 1.5px solid var(--ink);
+}
+
+.thermal-receipt hr {
+  border: none;
+  border-top: 1.5px dashed var(--ink);
+  margin: 12px 0;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--paper);
+  border-left: 1px solid rgba(17, 17, 16, 0.08);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--paper-container-high);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-secondary);
+}
+
+/* Print Query */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .printable-area, .printable-area * {
+    visibility: visible;
+  }
+  .printable-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Commercial POS Retail Utilities */
+.pos-product-card {
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-neo-sm);
+  transition: all 0.15s cubic-bezier(0.2, 0, 0, 1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  user-select: none;
+}
+
+.pos-product-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-neo-hover);
+  border-color: var(--ink);
+}
+
+.pos-product-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: var(--shadow-neo-active);
+}
+
+/* Pure Vanilla CSS 3D Tilting Card Effect (Aceternity-style, phone-safe) */
+.three-d-card-perspective {
+  perspective: 1000px;
+}
+
+.three-d-card-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.18s cubic-bezier(0.2, 0, 0, 1);
+  will-change: transform;
+  height: 100%;
+}
+
+.three-d-card-body {
+  transform-style: preserve-3d;
+  height: 100%;
+}
+
+.three-d-card-item {
+  transition: transform 0.2s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.three-d-card-perspective .pos-product-card:hover {
+  transform: none;
+  box-shadow: var(--shadow-neo-hover);
+  border-color: var(--ink);
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .three-d-card-perspective {
+    perspective: none;
+  }
+  .three-d-card-inner,
+  .three-d-card-body,
+  .three-d-card-item {
+    transform: none !important;
+    transition: none;
+  }
+}
+
+.pos-card-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 125px;
+  background: var(--paper-container);
+  overflow: hidden;
+  border-bottom: 1.5px solid var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-theme="dark"] .pos-card-img-wrap {
+  background: #121318;
+}
+
+.pos-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+  transition: transform 0.25s ease;
+}
+
+.pos-product-card:hover .pos-card-img {
+  transform: scale(1.08);
+}
+
+.pos-stock-bar {
+  height: 4px;
+  border-radius: var(--radius-full);
+  background: var(--paper-container);
+  overflow: hidden;
+  margin-top: 6px;
+}
+
+.pos-stock-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.3s ease;
+}
+
+/* Tactile Cashier Touch Numpad */
+.numpad-key {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 1.125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  border: 1.5px solid var(--ink-border);
+  border-radius: var(--radius-sm);
+  background: var(--paper-elevated);
+  color: var(--ink);
+  box-shadow: var(--shadow-neo-xs);
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.12s ease;
+  user-select: none;
+}
+
+.numpad-key:active {
+  transform: translate(1px, 1px);
+  box-shadow: none;
+}
+
+.numpad-key.accent {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+.numpad-key.action-enter {
+  background: var(--emerald);
+  color: #ffffff;
+}
+
+/* Cashier Hotkeys Bottom Dock */
+.pos-hotkeys-dock {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--nav-bg);
+  border-top: 1.5px solid var(--ink);
+  padding: 6px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 90;
+  font-size: 0.75rem;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.hotkey-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  background: var(--paper-container);
+  border: 1px solid var(--ink-border);
+  border-radius: var(--radius-xs);
+  font-weight: 700;
+}
+
+.hotkey-chip kbd {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+
+/* Accessibility Focus Ring */
+:focus-visible {
+  outline: 2.5px solid var(--blue, #2563eb);
+  outline-offset: 2px;
+}
+
+/* Responsive Media Breakpoints */
+@media (max-width: 1400px) {
+  .pos-main-grid {
+    grid-template-columns: 1fr 380px !important;
+  }
+}
+
+@media (max-width: 1280px) {
+  .pos-main-grid {
+    grid-template-columns: 1fr 340px !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pos-main-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Modular Bento Grid System */
+.bento-tile {
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink-border);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s cubic-bezier(0.2, 0, 0, 1), box-shadow 0.15s cubic-bezier(0.2, 0, 0, 1);
+}
+
+.bento-tile:hover {
+  border-color: var(--ink);
+  box-shadow: var(--shadow-neo-sm) !important;
+}
+
+/* ============================================================================
+   Unified Design System Primitives
+   Inspired by TailAdmin (tables/KPIs), Shadcn (tokens/forms/modals),
+   Relivo (POS cart hierarchy), and W3POS/Delites (grocery catalog grid)
+   ============================================================================ */
+
+/* TailAdmin-inspired Back-Office Tables */
+table {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+table thead th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  background: var(--paper-container);
+  border-bottom: 1px solid var(--hairline);
+  padding: 10px 14px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+table tbody td {
+  border-bottom: 1px solid var(--hairline);
+  padding: 10px 14px;
+  color: var(--ink);
+  vertical-align: middle;
+}
+
+table tbody tr:hover td {
+  background: var(--paper-container);
+}
+
+table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* TailAdmin-inspired KPI Metric Card */
+.kpi-card {
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink-border);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kpi-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.kpi-value {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.kpi-delta {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+/* Relivo-inspired POS Counter Sidebar Panel */
+.pos-cart-panel {
+  background: var(--paper-elevated);
+  border: 1.5px solid var(--ink-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+}
+
+.pos-summary-strip {
+  background: var(--paper-container);
+  border-top: 1px solid var(--hairline);
+  padding: 12px 16px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* W3POS / Delites-inspired Grocery Product Card Refinement */
+.pos-product-card {
+  border-radius: 12px;
+}
+
+.pos-product-card .pos-card-img-wrap {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.num, .tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1200px) {
+  .bento-tile-2x1 {
+    grid-column: span 4 !important;
+  }
+  .bento-tile-2x2 {
+    grid-column: span 4 !important;
+  }
+  .bento-tile-1x1 {
+    grid-column: span 2 !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .bento-tile-2x1,
+  .bento-tile-2x2,
+  .bento-tile-1x1 {
+    grid-column: span 4 !important;
+  }
+}
+
+

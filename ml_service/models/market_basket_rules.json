@@ -1,0 +1,72 @@
+[
+  {
+    "item_a": "prod-11",
+    "item_b": "prod-9",
+    "lift": 1.77,
+    "support": 0.0779,
+    "count": 3581
+  },
+  {
+    "item_a": "prod-3",
+    "item_b": "prod-6",
+    "lift": 1.77,
+    "support": 0.0797,
+    "count": 3662
+  },
+  {
+    "item_a": "prod-12",
+    "item_b": "prod-13",
+    "lift": 1.75,
+    "support": 0.079,
+    "count": 3629
+  },
+  {
+    "item_a": "prod-15",
+    "item_b": "prod-7",
+    "lift": 1.57,
+    "support": 0.0875,
+    "count": 4022
+  },
+  {
+    "item_a": "prod-1",
+    "item_b": "prod-4",
+    "lift": 1.56,
+    "support": 0.0877,
+    "count": 4028
+  },
+  {
+    "item_a": "prod-2",
+    "item_b": "prod-5",
+    "lift": 1.54,
+    "support": 0.0858,
+    "count": 3942
+  },
+  {
+    "item_a": "prod-14",
+    "item_b": "prod-8",
+    "lift": 1.54,
+    "support": 0.0874,
+    "count": 4015
+  },
+  {
+    "item_a": "prod-1",
+    "item_b": "prod-10",
+    "lift": 1.54,
+    "support": 0.0852,
+    "count": 3912
+  },
+  {
+    "item_a": "prod-16",
+    "item_b": "prod-2",
+    "lift": 1.5,
+    "support": 0.0829,
+    "count": 3808
+  },
+  {
+    "item_a": "prod-7",
+    "item_b": "prod-8",
+    "lift": 1.35,
+    "support": 0.093,
+    "count": 4274
+  }
+]

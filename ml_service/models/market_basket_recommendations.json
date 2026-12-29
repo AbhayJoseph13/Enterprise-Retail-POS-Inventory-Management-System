@@ -1,0 +1,154 @@
+{
+  "prod-2": [
+    {
+      "recommended_product_id": "prod-5",
+      "confidence": 0.327,
+      "lift": 1.54,
+      "co_occurrence_count": 3942
+    },
+    {
+      "recommended_product_id": "prod-16",
+      "confidence": 0.316,
+      "lift": 1.5,
+      "co_occurrence_count": 3808
+    }
+  ],
+  "prod-5": [
+    {
+      "recommended_product_id": "prod-2",
+      "confidence": 0.403,
+      "lift": 1.54,
+      "co_occurrence_count": 3942
+    }
+  ],
+  "prod-16": [
+    {
+      "recommended_product_id": "prod-2",
+      "confidence": 0.394,
+      "lift": 1.5,
+      "co_occurrence_count": 3808
+    }
+  ],
+  "prod-14": [
+    {
+      "recommended_product_id": "prod-8",
+      "confidence": 0.407,
+      "lift": 1.54,
+      "co_occurrence_count": 4015
+    }
+  ],
+  "prod-8": [
+    {
+      "recommended_product_id": "prod-14",
+      "confidence": 0.331,
+      "lift": 1.54,
+      "co_occurrence_count": 4015
+    },
+    {
+      "recommended_product_id": "prod-7",
+      "confidence": 0.352,
+      "lift": 1.35,
+      "co_occurrence_count": 4274
+    }
+  ],
+  "prod-11": [
+    {
+      "recommended_product_id": "prod-9",
+      "confidence": 0.369,
+      "lift": 1.77,
+      "co_occurrence_count": 3581
+    }
+  ],
+  "prod-9": [
+    {
+      "recommended_product_id": "prod-11",
+      "confidence": 0.375,
+      "lift": 1.77,
+      "co_occurrence_count": 3581
+    }
+  ],
+  "prod-15": [
+    {
+      "recommended_product_id": "prod-7",
+      "confidence": 0.41,
+      "lift": 1.57,
+      "co_occurrence_count": 4022
+    }
+  ],
+  "prod-7": [
+    {
+      "recommended_product_id": "prod-15",
+      "confidence": 0.334,
+      "lift": 1.57,
+      "co_occurrence_count": 4022
+    },
+    {
+      "recommended_product_id": "prod-8",
+      "confidence": 0.355,
+      "lift": 1.35,
+      "co_occurrence_count": 4274
+    }
+  ],
+  "prod-12": [
+    {
+      "recommended_product_id": "prod-13",
+      "confidence": 0.374,
+      "lift": 1.75,
+      "co_occurrence_count": 3629
+    }
+  ],
+  "prod-13": [
+    {
+      "recommended_product_id": "prod-12",
+      "confidence": 0.37,
+      "lift": 1.75,
+      "co_occurrence_count": 3629
+    }
+  ],
+  "prod-1": [
+    {
+      "recommended_product_id": "prod-4",
+      "confidence": 0.33,
+      "lift": 1.56,
+      "co_occurrence_count": 4028
+    },
+    {
+      "recommended_product_id": "prod-10",
+      "confidence": 0.321,
+      "lift": 1.54,
+      "co_occurrence_count": 3912
+    }
+  ],
+  "prod-10": [
+    {
+      "recommended_product_id": "prod-1",
+      "confidence": 0.41,
+      "lift": 1.54,
+      "co_occurrence_count": 3912
+    }
+  ],
+  "prod-4": [
+    {
+      "recommended_product_id": "prod-1",
+      "confidence": 0.414,
+      "lift": 1.56,
+      "co_occurrence_count": 4028
+    }
+  ],
+  "prod-3": [
+    {
+      "recommended_product_id": "prod-6",
+      "confidence": 0.373,
+      "lift": 1.77,
+      "co_occurrence_count": 3662
+    }
+  ],
+  "prod-6": [
+    {
+      "recommended_product_id": "prod-3",
+      "confidence": 0.378,
+      "lift": 1.77,
+      "co_occurrence_count": 3662
+    }
+  ]
+}

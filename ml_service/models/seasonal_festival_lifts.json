@@ -1,0 +1,250 @@
+{
+  "diwali": {
+    "Dairy & Eggs": {
+      "empirical_lift_multiplier": 42.29,
+      "festival_average_units": 42.3,
+      "baseline_average_units": 1.0,
+      "sample_days": 1068
+    },
+    "Staples & Grains": {
+      "empirical_lift_multiplier": 18.88,
+      "festival_average_units": 18.9,
+      "baseline_average_units": 1.0,
+      "sample_days": 1068
+    },
+    "Edible Oils": {
+      "empirical_lift_multiplier": 10.26,
+      "festival_average_units": 10.3,
+      "baseline_average_units": 1.0,
+      "sample_days": 356
+    },
+    "Packaged Foods": {
+      "empirical_lift_multiplier": 11.76,
+      "festival_average_units": 11.8,
+      "baseline_average_units": 1.0,
+      "sample_days": 356
+    },
+    "Beverages": {
+      "empirical_lift_multiplier": 25.46,
+      "festival_average_units": 25.5,
+      "baseline_average_units": 1.0,
+      "sample_days": 712
+    },
+    "Sweets & Mithai": {
+      "empirical_lift_multiplier": 6.0,
+      "festival_average_units": 6.0,
+      "baseline_average_units": 1.0,
+      "sample_days": 712
+    },
+    "Bakery & Snacks": {
+      "empirical_lift_multiplier": 23.64,
+      "festival_average_units": 23.6,
+      "baseline_average_units": 1.0,
+      "sample_days": 356
+    },
+    "Household & Cleaning": {
+      "empirical_lift_multiplier": 11.92,
+      "festival_average_units": 11.9,
+      "baseline_average_units": 1.0,
+      "sample_days": 356
+    },
+    "Personal Care": {
+      "empirical_lift_multiplier": 11.84,
+      "festival_average_units": 11.8,
+      "baseline_average_units": 1.0,
+      "sample_days": 356
+    },
+    "Spices & Seasoning": {
+      "empirical_lift_multiplier": 11.75,
+      "festival_average_units": 11.7,
+      "baseline_average_units": 1.0,
+      "sample_days": 356
+    }
+  },
+  "holi": {
+    "Dairy & Eggs": {
+      "empirical_lift_multiplier": 34.36,
+      "festival_average_units": 34.4,
+      "baseline_average_units": 1.0,
+      "sample_days": 1293
+    },
+    "Staples & Grains": {
+      "empirical_lift_multiplier": 17.83,
+      "festival_average_units": 17.8,
+      "baseline_average_units": 1.0,
+      "sample_days": 1293
+    },
+    "Edible Oils": {
+      "empirical_lift_multiplier": 8.94,
+      "festival_average_units": 8.9,
+      "baseline_average_units": 1.0,
+      "sample_days": 431
+    },
+    "Packaged Foods": {
+      "empirical_lift_multiplier": 11.78,
+      "festival_average_units": 11.8,
+      "baseline_average_units": 1.0,
+      "sample_days": 431
+    },
+    "Beverages": {
+      "empirical_lift_multiplier": 24.59,
+      "festival_average_units": 24.6,
+      "baseline_average_units": 1.0,
+      "sample_days": 862
+    },
+    "Sweets & Mithai": {
+      "empirical_lift_multiplier": 5.73,
+      "festival_average_units": 5.7,
+      "baseline_average_units": 1.0,
+      "sample_days": 862
+    },
+    "Bakery & Snacks": {
+      "empirical_lift_multiplier": 26.22,
+      "festival_average_units": 26.2,
+      "baseline_average_units": 1.0,
+      "sample_days": 431
+    },
+    "Household & Cleaning": {
+      "empirical_lift_multiplier": 11.96,
+      "festival_average_units": 12.0,
+      "baseline_average_units": 1.0,
+      "sample_days": 431
+    },
+    "Personal Care": {
+      "empirical_lift_multiplier": 11.93,
+      "festival_average_units": 11.9,
+      "baseline_average_units": 1.0,
+      "sample_days": 431
+    },
+    "Spices & Seasoning": {
+      "empirical_lift_multiplier": 11.97,
+      "festival_average_units": 12.0,
+      "baseline_average_units": 1.0,
+      "sample_days": 431
+    }
+  },
+  "eid": {
+    "Dairy & Eggs": {
+      "empirical_lift_multiplier": 36.96,
+      "festival_average_units": 37.0,
+      "baseline_average_units": 1.0,
+      "sample_days": 1593
+    },
+    "Staples & Grains": {
+      "empirical_lift_multiplier": 20.08,
+      "festival_average_units": 20.1,
+      "baseline_average_units": 1.0,
+      "sample_days": 1593
+    },
+    "Edible Oils": {
+      "empirical_lift_multiplier": 9.25,
+      "festival_average_units": 9.2,
+      "baseline_average_units": 1.0,
+      "sample_days": 531
+    },
+    "Packaged Foods": {
+      "empirical_lift_multiplier": 12.19,
+      "festival_average_units": 12.2,
+      "baseline_average_units": 1.0,
+      "sample_days": 531
+    },
+    "Beverages": {
+      "empirical_lift_multiplier": 31.46,
+      "festival_average_units": 31.5,
+      "baseline_average_units": 1.0,
+      "sample_days": 1062
+    },
+    "Sweets & Mithai": {
+      "empirical_lift_multiplier": 5.4,
+      "festival_average_units": 5.4,
+      "baseline_average_units": 1.0,
+      "sample_days": 1062
+    },
+    "Bakery & Snacks": {
+      "empirical_lift_multiplier": 24.77,
+      "festival_average_units": 24.8,
+      "baseline_average_units": 1.0,
+      "sample_days": 531
+    },
+    "Household & Cleaning": {
+      "empirical_lift_multiplier": 12.37,
+      "festival_average_units": 12.4,
+      "baseline_average_units": 1.0,
+      "sample_days": 531
+    },
+    "Personal Care": {
+      "empirical_lift_multiplier": 12.3,
+      "festival_average_units": 12.3,
+      "baseline_average_units": 1.0,
+      "sample_days": 531
+    },
+    "Spices & Seasoning": {
+      "empirical_lift_multiplier": 13.34,
+      "festival_average_units": 13.3,
+      "baseline_average_units": 1.0,
+      "sample_days": 531
+    }
+  },
+  "navratri": {
+    "Dairy & Eggs": {
+      "empirical_lift_multiplier": 37.01,
+      "festival_average_units": 37.0,
+      "baseline_average_units": 1.0,
+      "sample_days": 1527
+    },
+    "Staples & Grains": {
+      "empirical_lift_multiplier": 20.1,
+      "festival_average_units": 20.1,
+      "baseline_average_units": 1.0,
+      "sample_days": 1527
+    },
+    "Edible Oils": {
+      "empirical_lift_multiplier": 9.42,
+      "festival_average_units": 9.4,
+      "baseline_average_units": 1.0,
+      "sample_days": 509
+    },
+    "Packaged Foods": {
+      "empirical_lift_multiplier": 12.62,
+      "festival_average_units": 12.6,
+      "baseline_average_units": 1.0,
+      "sample_days": 509
+    },
+    "Beverages": {
+      "empirical_lift_multiplier": 22.09,
+      "festival_average_units": 22.1,
+      "baseline_average_units": 1.0,
+      "sample_days": 1018
+    },
+    "Sweets & Mithai": {
+      "empirical_lift_multiplier": 5.51,
+      "festival_average_units": 5.5,
+      "baseline_average_units": 1.0,
+      "sample_days": 1018
+    },
+    "Bakery & Snacks": {
+      "empirical_lift_multiplier": 25.29,
+      "festival_average_units": 25.3,
+      "baseline_average_units": 1.0,
+      "sample_days": 509
+    },
+    "Household & Cleaning": {
+      "empirical_lift_multiplier": 12.63,
+      "festival_average_units": 12.6,
+      "baseline_average_units": 1.0,
+      "sample_days": 509
+    },
+    "Personal Care": {
+      "empirical_lift_multiplier": 12.55,
+      "festival_average_units": 12.5,
+      "baseline_average_units": 1.0,
+      "sample_days": 509
+    },
+    "Spices & Seasoning": {
+      "empirical_lift_multiplier": 12.69,
+      "festival_average_units": 12.7,
+      "baseline_average_units": 1.0,
+      "sample_days": 509
+    }
+  }
+}
