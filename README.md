@@ -175,3 +175,6 @@ npm --prefix server run build
 
 ## 📄 License
 ISC License — Developed for Enterprise Supermarket Retail Chains & Hypermarkets.
+
+## 👥 Contributors
+- **[Rahul Parmar](https://github.com/rhlprmr)**
